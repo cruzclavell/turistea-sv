@@ -131,10 +131,6 @@ button:hover{
     column-gap: 1.5rem
 }
 
-aside {
-    display: grid;
-    grid-template-columns: auto;
-}
 
 .tarjeta{
     background: var(--fondo2);
@@ -240,6 +236,7 @@ footer a{
 p{
     font-size: 18px;
 }
+
 
 @media (max-width: 1000px) {
     header {
