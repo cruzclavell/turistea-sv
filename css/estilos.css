@@ -254,4 +254,8 @@ p{
         display: flex;
         flex-wrap: wrap;
     }
+
+    .video {
+        text-align: center;
+    }
 }
